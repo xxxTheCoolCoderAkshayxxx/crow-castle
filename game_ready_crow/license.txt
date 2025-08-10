@@ -1,0 +1,8 @@
+Model Information:
+* title:	Game ready crow
+* source:	https://sketchfab.com/3d-models/game-ready-crow-7f41fdc16ea3442788355809271cc50d
+* author:	charliecatling (https://sketchfab.com/charliecatling)
+
+Model License:
+* license type:	SKETCHFAB Standard (https://sketchfab.com/licenses)
+* requirements:	Under basic restrictions, use worldwide, on all types of media, commercially or not, and in all types of derivative works

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8" />
+    <script src="https://aframe.io/releases/1.3.0/aframe.min.js"></script>
+
+  <script src="https://cdn.jsdelivr.net/gh/donmccurdy/aframe-extras@v6.1.1/dist/aframe-extras.min.js"></script>
+
+</head>
+
+<body>
+    <a-scene>
+
+        <a-assets>
+            <a-asset-item id="tree" src="gltfModels/game_ready_crow/scene.gltf"></a-asset-item>
+             <a-asset-item id="castle" src="castleGLTF/scene.gltf"></a-asset-item>
+         
+
+        </a-assets>
+
+        
+        <a-entity scale="3 3 3" gltf-model="#castle" animation-mixer position="10 3 10"></a-entity>
+        <a-entity scale="3 3 3" gltf-model="#tree" animation-mixer position="10 3 10"></a-entity>
+      
+       
+
+         
+ <a-camera look-controls-enabled wasd-controls= "fly:true" position="0 5 15"></a-camera>
+
+    </a-scene>
+</body>
+
+</html>
